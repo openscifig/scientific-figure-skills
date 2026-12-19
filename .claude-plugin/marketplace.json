@@ -1,0 +1,21 @@
+{
+  "name": "openscifig",
+  "owner": {
+    "name": "OpenSciFig",
+    "email": "hello@scidrawai.com",
+    "url": "https://github.com/openscifig"
+  },
+  "metadata": {
+    "description": "Free deterministic scientific figure skills and MCP configs backed by SciDraw AI (scidrawai.com).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "scientific-figures",
+      "description": "Generate PRISMA 2020/CONSORT 2025 SVG flowcharts, check publisher graphical abstract specs, build microplate maps, and calculate scientific poster sizes.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/scientific-figures"]
+    }
+  ]
+}

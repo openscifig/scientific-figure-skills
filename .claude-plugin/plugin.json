@@ -1,0 +1,23 @@
+{
+  "name": "scientific-figures",
+  "version": "1.0.0",
+  "description": "Free deterministic scientific figure tools via the public SciDraw AI MCP server (PRISMA 2020, CONSORT 2025, graphical abstract specs, well plate maps, poster sizing).",
+  "author": {
+    "name": "OpenSciFig",
+    "email": "hello@scidrawai.com",
+    "url": "https://github.com/openscifig"
+  },
+  "homepage": "https://scidrawai.com/mcp",
+  "repository": "https://github.com/openscifig/scientific-figure-skills",
+  "license": "MIT",
+  "keywords": [
+    "scientific-figures",
+    "prisma",
+    "consort",
+    "graphical-abstract",
+    "microplate",
+    "poster",
+    "mcp"
+  ],
+  "skills": ["./skills/scientific-figures"]
+}
