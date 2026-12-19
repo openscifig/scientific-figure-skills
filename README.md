@@ -12,7 +12,8 @@ Maintained by **OpenSciFig** (`https://github.com/openscifig`).
 | --- | --- |
 | `generate_prisma_flowchart` | PRISMA 2020 or PRISMA-ScR systematic review SVG with automatic count derivation & checks |
 | `generate_consort_flowchart` | CONSORT 2025 or 2010 RCT flow diagram SVG (parallel, crossover, cluster, non-inferiority; 2–4 arms) |
-| `lookup_graphical_abstract_spec` | Verified publisher requirements (`elsevier`, `mdpi`, `ieee`, `acs`, `rsc-advances`) + image dimension/ratio/DPI check |
+| `lookup_graphical_abstract_spec` | Verified publisher graphical abstract / TOC requirements (`elsevier`, `mdpi`, `ieee`, `acs`, `rsc-advances`) + image dimension/ratio/DPI check |
+| `lookup_journal_figure_spec` | Verified Nature & Elsevier main-manuscript figure column widths (`1`, `1.5`, `2` columns), 150/300/600 DPI pixel targets, and image width/DPI check |
 | `generate_well_plate_map` | Colorblind-safe 24/48/96/384-well microplate SVG & CSV maps |
 | `calculate_poster_spec` | Poster dimensions (in/cm/mm), print pixel sizes (150/300 DPI), and recommended typography scales |
 
